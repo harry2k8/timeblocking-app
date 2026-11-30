@@ -1,0 +1,13 @@
+{
+  "name": "Time Blocking",
+  "short_name": "Time Blocking",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbfdff",
+  "theme_color": "#fbfdff",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

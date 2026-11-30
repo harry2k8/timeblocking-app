@@ -1,0 +1,6 @@
+{
+  "appId": "com.timeblocking.app",
+  "appName": "Time Blocking",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
